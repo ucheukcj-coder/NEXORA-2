@@ -54,6 +54,12 @@ Start the development server:
 npm run dev
 ```
 
+## 🚀 Deploying to GitHub Pages
+
+The GitHub Actions workflow builds the app with Vite and deploys the generated `dist` directory whenever changes are pushed to `main`.
+
+In the repository settings, go to **Pages** and set the build and deployment source to **GitHub Actions**.
+
 ## 📁 Project Purpose
 
 This project was developed as part of my web development learning journey, focusing on building a modern web interface with React, reusable components, routing, and responsive design.

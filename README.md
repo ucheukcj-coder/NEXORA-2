@@ -1,17 +1,38 @@
-# React + Vite
+# NEXORA-2
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Independent digital creative studio — digital experiences that move brands.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Nexora is a creative technology studio specializing in digital design, web development, brand identity, and digital solutions.
 
-## React Compiler
+## Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home** — Hero section, services, selected projects, about, and CTA
+- **About** — Studio perspective, philosophy, values, capabilities
+- **Services** — Web Development, UI/UX Design, Brand Identity, Digital Solutions
+- **Projects** — Selected work including Alberto Watch and Multiplayer Arena
+- **Team** — Studio philosophy, disciplines, collaboration
+- **Contact** — Contact form and inquiry page
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# NEXORA-2" 
+- React 19 + Vite
+- React Router for navigation
+- GSAP for scroll animations
+- Responsive CSS design
+
+## Scripts
+
+- `npm run dev` — Start development server
+- `npm run build` — Build for production
+- `npm run lint` — Run ESLint
+- `npm run preview` — Preview production build
+
+## Deployment
+
+Deployed on GitHub Pages at `https://ucheukcj-coder.github.io/NEXORA-2/`.
+
+## Contact
+
+Email: ucheukcj@gmail.com

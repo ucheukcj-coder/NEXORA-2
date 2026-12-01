@@ -1,0 +1,283 @@
+
+.projects-page {
+  background: #080808;
+  color: #f3f3f3;
+}
+
+/* HERO */
+
+.projects-hero {
+  padding: 35px 8% 100px;
+}
+
+.projects-topline {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #292929;
+  padding-bottom: 22px;
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.projects-eyebrow {
+  color: #bd985c;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 100px;
+}
+
+.projects-hero h1 {
+  font-size: clamp(70px, 11vw, 150px);
+  line-height: .95;
+  letter-spacing: -7px;
+  font-weight: 400;
+  margin: 30px 0;
+}
+
+.projects-hero h1 span {
+  color: #777;
+}
+
+.projects-hero-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 45px;
+}
+
+.projects-hero-bottom p {
+  max-width: 440px;
+  color: #999;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.projects-hero-bottom span {
+  color: #bd985c;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+/* PROJECT GRID */
+
+.projects-grid-section {
+  padding: 40px 8% 120px;
+  border-top: 1px solid #292929;
+}
+
+.projects-section-heading {
+  display: flex;
+  justify-content: space-between;
+  color: #bd985c;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 45px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.project-card {
+  min-width: 0;
+}
+
+.project-image-link {
+  text-decoration: none;
+  display: block;
+  overflow: hidden;
+}
+
+.project-image {
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+  background: #151515;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .8s cubic-bezier(.2,.7,.2,1);
+  filter: brightness(.75);
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.06);
+  filter: brightness(.95);
+}
+
+.project-image-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 25px;
+}
+
+.project-image-overlay span {
+  background: #bd985c;
+  color: #080808;
+  padding: 15px 20px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  transform: translateY(15px);
+  opacity: 0;
+  transition: .4s;
+}
+
+.project-card:hover .project-image-overlay span {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.project-card-info {
+  padding-top: 25px;
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #bd985c;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.project-card-info h2 {
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  margin: 20px 0 10px;
+}
+
+.project-card-info > p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.project-visit {
+  display: inline-flex;
+  justify-content: space-between;
+  gap: 40px;
+  color: #ddd;
+  text-decoration: none;
+  border-bottom: 1px solid #444;
+  padding-bottom: 12px;
+  margin-top: 20px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: .3s;
+}
+
+.project-visit:hover {
+  color: #bd985c;
+  border-color: #bd985c;
+}
+
+/* BOTTOM CTA */
+
+.projects-bottom-cta {
+  background: #151515;
+  padding: 110px 8%;
+}
+
+.projects-bottom-cta > p {
+  color: #bd985c;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.projects-bottom-cta h2 {
+  font-size: clamp(50px, 8vw, 110px);
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: -4px;
+  margin: 35px 0;
+}
+
+.projects-bottom-cta h2 span {
+  color: #777;
+}
+
+.projects-bottom-cta > a {
+  display: inline-block;
+  padding: 18px 23px;
+  border: 1px solid #bd985c;
+  text-decoration: none;
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: .3s;
+}
+
+.projects-bottom-cta > a:hover {
+  background: #bd985c;
+  color: #080808;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .projects-hero {
+    padding: 30px 6% 80px;
+  }
+
+  .projects-hero h1 {
+    font-size: 75px;
+    letter-spacing: -4px;
+  }
+
+  .projects-hero-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .projects-grid-section {
+    padding: 40px 6% 80px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .project-image {
+    height: 380px;
+  }
+
+  .projects-bottom-cta {
+    padding: 80px 6%;
+  }
+
+  .projects-bottom-cta h2 {
+    font-size: 60px;
+    letter-spacing: -3px;
+  }
+}
+
+@media (max-width: 450px) {
+  .projects-hero h1 {
+    font-size: 58px;
+  }
+
+  .project-image {
+    height: 280px;
+  }
+
+  .project-card-info h2 {
+    font-size: 30px;
+  }
+
+  .projects-bottom-cta h2 {
+    font-size: 48px;
+  }
+}

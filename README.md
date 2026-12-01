@@ -1,38 +1,63 @@
 # NEXORA-2
 
-Independent digital creative studio — digital experiences that move brands.
+### A Modern Digital Agency Website Built with React
 
-## About
+NEXORA is a modern digital creative agency website designed to showcase digital services through a clean interface, immersive visuals, smooth animations, and responsive layouts.
 
-Nexora is a creative technology studio specializing in digital design, web development, brand identity, and digital solutions.
+## 🌐 Live Demo
 
-## Pages
+[https://ucheukcj-coder.github.io/NEXORA-2/](https://ucheukcj-coder.github.io/NEXORA-2/)
 
-- **Home** — Hero section, services, selected projects, about, and CTA
-- **About** — Studio perspective, philosophy, values, capabilities
-- **Services** — Web Development, UI/UX Design, Brand Identity, Digital Solutions
-- **Projects** — Selected work including Alberto Watch and Multiplayer Arena
-- **Team** — Studio philosophy, disciplines, collaboration
-- **Contact** — Contact form and inquiry page
+## ✨ Features
 
-## Tech Stack
+- Modern responsive design
+- React component-based architecture
+- Multi-page navigation
+- Interactive user interface
+- Smooth animations and visual effects
+- Services showcase
+- Contact page
+- Responsive layouts for different screen sizes
 
-- React 19 + Vite
-- React Router for navigation
-- GSAP for scroll animations
-- Responsive CSS design
+## 🛠️ Built With
 
-## Scripts
+- React
+- JavaScript
+- Vite
+- CSS
+- React Router DOM
+- ESLint
 
-- `npm run dev` — Start development server
-- `npm run build` — Build for production
-- `npm run lint` — Run ESLint
-- `npm run preview` — Preview production build
+## 🚀 Getting Started
 
-## Deployment
+Clone the repository:
 
-Deployed on GitHub Pages at `https://ucheukcj-coder.github.io/NEXORA-2/`.
+```bash
+git clone https://github.com/ucheukcj-coder/NEXORA-2.git
+```
 
-## Contact
+Navigate into the project:
 
-Email: ucheukcj@gmail.com
+```bash
+cd NEXORA-2
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📁 Project Purpose
+
+This project was developed as part of my web development learning journey, focusing on building a modern web interface with React, reusable components, routing, and responsive design.
+
+---
+
+**Developed by Ucee**
